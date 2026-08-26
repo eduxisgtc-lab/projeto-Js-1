@@ -4,7 +4,7 @@ Meu projeto de conversor de moedas desenvolvido durante meus estudos de JavaScri
 
 ## 🚀 Acesse o projeto
 
-[🔗 Ver projeto](COLOQUE-SEU-LINK-AQUI)
+[🔗 Ver projeto](http://conversor.eduxis-lab/)
 
 ## 🛠️ Tecnologias
 
